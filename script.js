@@ -359,4 +359,14 @@
   }
 
   render();
+
+  /* ---- Plats en 3D / réalité augmentée ---- */
+  var arCss = document.createElement('link');
+  arCss.rel = 'stylesheet'; arCss.href = 'assets/ar/ar.css?v=1';
+  arCss.onload = function () {
+    var ar = document.createElement('script');
+    ar.src = 'assets/ar/ar.js?v=1';
+    document.body.appendChild(ar);
+  };
+  document.head.appendChild(arCss);
 })();
