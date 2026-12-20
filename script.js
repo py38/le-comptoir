@@ -362,10 +362,10 @@
 
   /* ---- Plats en 3D / réalité augmentée ---- */
   var arCss = document.createElement('link');
-  arCss.rel = 'stylesheet'; arCss.href = 'assets/ar/ar.css?v=2';
+  arCss.rel = 'stylesheet'; arCss.href = 'assets/ar/ar.css?v=3';
   arCss.onload = function () {
     var ar = document.createElement('script');
-    ar.src = 'assets/ar/ar.js?v=2';
+    ar.src = 'assets/ar/ar.js?v=3';
     document.body.appendChild(ar);
   };
   document.head.appendChild(arCss);

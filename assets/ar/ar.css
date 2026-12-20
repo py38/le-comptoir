@@ -45,3 +45,10 @@
 @media(max-width:640px){.ar-teaser{flex-direction:column;text-align:center;gap:1rem}.ar-teaser__txt{text-align:center}.ar-teaser__pics{padding-left:14px}.ar.desk .ar__qr{display:none}}
 @media(max-height:620px){.ar__thumbs{display:none}.ar__bot{gap:.5rem;padding-top:1rem}}
 .ar.desk model-viewer{height:calc(100% - 130px)}
+.ar__cam{position:absolute;inset:0;display:none;background:#000}
+.ar__cam video,.ar__cam canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ar.live .ar__cam{display:block}.ar.live .ar__stage,.ar.live .ar__fx,.ar.live .ar__scan{visibility:hidden}
+.ar.live .ar__top{padding-bottom:2.5rem;background:linear-gradient(rgba(5,12,16,.7),transparent)}
+.ar.live .ar__place{animation:none}
+.ar__pro{background:none;border:0;color:var(--gold-soft);font-family:var(--sans);font-size:.8rem;text-decoration:underline;text-underline-offset:4px;min-height:44px;margin:-.5rem 0;cursor:pointer}
+.ar.desk .ar__pro{display:none}
