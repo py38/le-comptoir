@@ -44,3 +44,4 @@
 .ar.desk .ar__qr{display:block}.ar.desk .ar__place{display:none}
 @media(max-width:640px){.ar-teaser{flex-direction:column;text-align:center;gap:1rem}.ar-teaser__txt{text-align:center}.ar-teaser__pics{padding-left:14px}.ar.desk .ar__qr{display:none}}
 @media(max-height:620px){.ar__thumbs{display:none}.ar__bot{gap:.5rem;padding-top:1rem}}
+.ar.desk model-viewer{height:calc(100% - 130px)}

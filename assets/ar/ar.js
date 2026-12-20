@@ -7,7 +7,7 @@
   var DISHES = [
     { id: 'entrecote', match: 'Entrecôte de bœuf Simental', title: 'Entrecôte de bœuf Simental', size: 'Assiette de 30 cm', hot: true, orbit: '25deg 58deg 105%', from: '-110deg 20deg 190%',
       by: 'Shahriar Shahrabi', url: 'https://sketchfab.com/3d-models/florence-steak-fiorentina-bistecca-969285ae788c41cd914387cecf088708' },
-    { id: 'salade', match: '« Salade César »', title: 'Salade César à notre façon', size: 'Assiette de 24 cm', orbit: '20deg 62deg 105%', from: '-120deg 25deg 190%',
+    { id: 'salade', match: '« Salade César »', title: 'Salade César à notre façon', size: 'Assiette de 24 cm', light: '.88', orbit: '20deg 62deg 105%', from: '-120deg 25deg 190%',
       by: 'Nantsune Co. Ltd', url: 'https://sketchfab.com/3d-models/lettuce-bowl-salad-by-chef-yoshida-2df67b7644d742d2b0c198bedfd7c3f2' },
     { id: 'tartelette', match: 'Desserts du moment', title: 'Desserts du moment', size: 'Tartelette de 8,5 cm', orbit: '30deg 68deg 115%', from: '-130deg 30deg 200%',
       by: 'Emm', url: 'https://sketchfab.com/3d-models/raspberry-cake-cfcd4baf21944296bb93fc3c02d51dfe' }
@@ -122,7 +122,7 @@
       '&checkoutTitle=' + encodeURIComponent(d.title) + '&checkoutSubtitle=' + encodeURIComponent('Le Comptoir · Abidjan') + '&price=' + encodeURIComponent(d.price + ' F');
     var at = { src: BASE + d.id + '.glb' + V, 'ios-src': BASE + d.id + '.usdz' + V + bar, alt: d.title + ', modèle 3D',
       ar: '', 'ar-modes': 'scene-viewer webxr quick-look', 'ar-scale': 'fixed', 'camera-controls': '', 'touch-action': 'none', 'disable-pan': '',
-      'interaction-prompt': 'none', 'shadow-intensity': '1.3', 'shadow-softness': '.8', exposure: '1.15', 'tone-mapping': 'commerce', 'environment-image': 'neutral',
+      'interaction-prompt': 'none', 'shadow-intensity': '1.3', 'shadow-softness': '.8', exposure: d.light || '1.15', 'tone-mapping': 'commerce', 'environment-image': 'neutral',
       'camera-orbit': calm ? d.orbit : d.from, 'field-of-view': '30deg', 'min-camera-orbit': 'auto 5deg 45%', 'max-camera-orbit': 'auto 88deg 220%', 'interpolation-decay': '50' };
     for (var k in at) mv.setAttribute(k, at[k]);
     mv.addEventListener('progress', function (e) { if (g === gen) q('.ar__load b').style.width = Math.round(e.detail.totalProgress * 100) + '%'; });
