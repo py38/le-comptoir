@@ -3,7 +3,7 @@
    Ajouter un plat : un objet ci-dessous + <id>.glb, <id>.usdz, <id>.jpg, qr-<id>.svg */
 (function () {
   'use strict';
-  var BASE = new URL('./', document.currentScript.src).href, V = '?v=3';
+  var BASE = new URL('./', document.currentScript.src).href, V = '?v=4';
   var DISHES = [
     { id: 'entrecote', match: 'Entrecôte de bœuf Simental', title: 'Entrecôte de bœuf Simental', size: 'Assiette de 30 cm', hot: true, orbit: '25deg 58deg 105%', from: '-110deg 20deg 190%',
       by: 'Shahriar Shahrabi', url: 'https://sketchfab.com/3d-models/florence-steak-fiorentina-bistecca-969285ae788c41cd914387cecf088708' },
